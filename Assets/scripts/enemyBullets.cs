@@ -6,9 +6,20 @@ public class enemyBullets : MonoBehaviour
     [SerializeField] private float bulletSpeed = 10f;
     [SerializeField] private float bulletLifetime = 3f;
     [SerializeField] private float spawnOffset = 0.75f;
+    [SerializeField] private float bulletInterval = 5f;
+
+    private float bulletTimer;
 
     private void Update()
     {
+        bulletTimer += Time.deltaTime;
+        if (bulletTimer < bulletInterval)
+        {
+            return;
+        }
+
+        bulletTimer -= bulletInterval;
+
         GameObject bullet = Instantiate(
             alienBulletPrefab,
             transform.position + Vector3.down * spawnOffset,
