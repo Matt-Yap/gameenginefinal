@@ -1193,7 +1193,7 @@ Transform:
   m_GameObject: {fileID: 1805399778}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.003, y: 0.007, z: 0}
   m_LocalScale: {x: 100, y: 100, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1478,6 +1478,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2045770695002435578, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3735926103163391819, guid: 929066ea7f6aa084d9b39cbd2f43b014, type: 3}
+    - target: {fileID: 2045770695002435578, guid: 191ca8738029650499b295c441a22346, type: 3}
       propertyPath: m_SortingOrder
       value: 3
       objectReference: {fileID: 0}
@@ -1487,11 +1491,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8702528292015861410, guid: 191ca8738029650499b295c441a22346, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 8702528292015861410, guid: 191ca8738029650499b295c441a22346, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.5
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 8702528292015861410, guid: 191ca8738029650499b295c441a22346, type: 3}
       propertyPath: m_LocalScale.z
@@ -1536,6 +1540,30 @@ PrefabInstance:
     - target: {fileID: 8702528292015861410, guid: 191ca8738029650499b295c441a22346, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_Size.x
+      value: 5.4410553
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_Size.y
+      value: 4.152278
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.00870657
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.060955524
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 5.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8911825668333525651, guid: 191ca8738029650499b295c441a22346, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 4.05
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
